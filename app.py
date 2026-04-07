@@ -94,7 +94,7 @@ while option != 8:
                     print("\n-----------------------------------\n")
                     break
                 elif decision == "C":
-                    # Cancelar la carga y mantener el tasks actual
+                    # Cancel the load
                     print("Load cancel.")
                     print("\n-----------------------------------\n")
                     break

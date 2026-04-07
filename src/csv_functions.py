@@ -16,7 +16,8 @@ def save_csv(tasks, path, header=True):
         if directory and not os.path.exists(directory): # Si hay un directory especificado y no existe, lo crea
             os.makedirs(directory, exist_ok=True)
         
-        with open(path, mode='w', newline='', encoding='utf-8') as archivo: #w=modo escritura (sobrescribe si el archivo existe), newline='' para evitar líneas en blanco adicionales, utf-8 para evitar problemas de codificación, with open para asegurar cierre del archivo
+        with open(path, mode='w', newline='', encoding='utf-8') as archivo: 
+            #w=modo escritura (sobrescribe si el archivo existe), newline='' para evitar líneas en blanco adicionales, utf-8 para evitar problemas de codificación, with open para asegurar cierre del archivo
             fields = ['id','title', 'description', 'priority', 'status']
             writer = csv.DictWriter(archivo, fieldnames=fields)
             

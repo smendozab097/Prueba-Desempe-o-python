@@ -19,6 +19,8 @@ This is a console-based application designed for task management. The system all
 
 *Data Structures:* Utilizes a list of dictionaries to store tasks records dynamically.
 
+*Data Persistence:* Capability to save and load data using .csv files to maintain information between sessions.
+
 *Error Handling:* Basic exception handling to prevent the program from crashing during invalid inputs using try except for this.
 
     
@@ -38,3 +40,4 @@ This is a console-based application designed for task management. The system all
     Use the Search or Update functions to manage the specific record.
     Choose the Exit option (6) to close the program safely.
 
+Author: Sebastian Mendoza Brieva | cc 1143461186 | clan 10
